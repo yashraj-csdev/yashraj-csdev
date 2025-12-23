@@ -1,16 +1,32 @@
-## Hi there 👋
+## Hi 👋 I'm Yashraj
 
-<!--
-**yashraj-csdev/yashraj-csdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BSc Computer Science Student  
+💻 Aspiring Software & Game Developer  
+🧠 Learning C, C++, Python and Problem Solving  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Skills
+- C
+- C++
+- Python
+- Basic Data Structures
+- Git & GitHub
+
+---
+
+### 📚 Currently Learning
+- Data Structures & Algorithms
+- Object-Oriented Programming
+- Game Development Basics
+
+---
+
+### 🎯 Goals
+- Build strong programming fundamentals
+- Create small games and software projects
+- Contribute to open-source in the future
+
+
+
+
